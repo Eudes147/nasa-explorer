@@ -1,0 +1,361 @@
+{
+  "roversList": [
+    {
+      "id": "curiosity",
+      "name": "Curiosity",
+      "landingDate": "2012-08-06",
+      "status": "active"
+    },
+    {
+      "id": "perseverance",
+      "name": "Perseverance",
+      "landingDate": "2021-02-18",
+      "status": "active"
+    },
+    {
+      "id": "opportunity",
+      "name": "Opportunity",
+      "landingDate": "2004-01-25",
+      "status": "completed"
+    },
+    {
+      "id": "spirit",
+      "name": "Spirit",
+      "landingDate": "2004-01-04",
+      "status": "completed"
+    },
+    {
+      "id": "sojourner",
+      "name": "Sojourner",
+      "landingDate": "1997-07-04",
+      "status": "completed"
+    }
+  ],
+  "marsPhotos": {
+    "curiosity": {
+      "rover": "Curiosity",
+      "photos": [
+        {
+          "id": 1001,
+          "img_src": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/01000/opgs/edr/fcam/FLB_486456045EDR_F0481570FHAZ00323M_.JPG",
+          "earth_date": "2015-05-30",
+          "sol": 1000,
+          "camera": {
+            "id": 1,
+            "name": "FHAZ",
+            "full_name": "Front Hazard Avoidance Camera"
+          },
+          "rover": { "id": 5, "name": "Curiosity" }
+        },
+        {
+          "id": 1002,
+          "img_src": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/01000/opgs/edr/ncam/NLB_486456314EDR_F0481570NCAM00323M_.JPG",
+          "earth_date": "2015-05-30",
+          "sol": 1000,
+          "camera": {
+            "id": 2,
+            "name": "NAVCAM",
+            "full_name": "Navigation Camera"
+          },
+          "rover": { "id": 5, "name": "Curiosity" }
+        },
+        {
+          "id": 1003,
+          "img_src": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/01000/opgs/edr/rcam/RLB_486456250EDR_F0481570RHAZ00323M_.JPG",
+          "earth_date": "2015-05-30",
+          "sol": 1000,
+          "camera": {
+            "id": 3,
+            "name": "RHAZ",
+            "full_name": "Rear Hazard Avoidance Camera"
+          },
+          "rover": { "id": 5, "name": "Curiosity" }
+        },
+        {
+          "id": 1004,
+          "img_src": "https://mars.nasa.gov/msl-raw-images/msss/01000/mcam/1000MR0044630000403690E01_DXXX.jpg",
+          "earth_date": "2015-06-01",
+          "sol": 1002,
+          "camera": {
+            "id": 4,
+            "name": "MAST",
+            "full_name": "Mast Camera"
+          },
+          "rover": { "id": 5, "name": "Curiosity" }
+        },
+        {
+          "id": 1005,
+          "img_src": "https://mars.nasa.gov/msl-raw-images/msss/01000/mcam/1000ML0044630000403690E01_DXXX.jpg",
+          "earth_date": "2015-06-02",
+          "sol": 1003,
+          "camera": {
+            "id": 4,
+            "name": "MAST",
+            "full_name": "Mast Camera"
+          },
+          "rover": { "id": 5, "name": "Curiosity" }
+        }
+      ]
+    },
+    "perseverance": {
+      "rover": "Perseverance",
+      "photos": [
+        {
+          "id": 2001,
+          "img_src": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/00003/ids/edr/browse/ncam/NLF_0003_0667302636_000ECM_N0030000_01_295J_01.jpg",
+          "earth_date": "2021-02-21",
+          "sol": 3,
+          "camera": {
+            "id": 10,
+            "name": "NAVCAM",
+            "full_name": "Navigation Camera"
+          },
+          "rover": { "id": 8, "name": "Perseverance" }
+        },
+        {
+          "id": 2002,
+          "img_src": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/00003/ids/edr/browse/hazcam/HLF_0003_0667302924_000ECM_N0030000_01_295J_01.jpg",
+          "earth_date": "2021-02-21",
+          "sol": 3,
+          "camera": {
+            "id": 11,
+            "name": "HAZCAM",
+            "full_name": "Hazard Avoidance Camera"
+          },
+          "rover": { "id": 8, "name": "Perseverance" }
+        },
+        {
+          "id": 2003,
+          "img_src": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/00004/ids/edr/browse/sherloc/SLF_0004_0667311527_000ECM_N0030000_01_295J_01.jpg",
+          "earth_date": "2021-02-22",
+          "sol": 4,
+          "camera": {
+            "id": 12,
+            "name": "SHERLOC",
+            "full_name": "Scanning Habitable Environments with Raman & Luminescence"
+          },
+          "rover": { "id": 8, "name": "Perseverance" }
+        },
+        {
+          "id": 2004,
+          "img_src": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/00006/ids/edr/browse/mastcamz/ZLF_0006_0667332742_000EBR_N0030000_01_295J_01.jpg",
+          "earth_date": "2021-02-24",
+          "sol": 6,
+          "camera": {
+            "id": 13,
+            "name": "MASTCAM-Z",
+            "full_name": "Mast Camera Zoom"
+          },
+          "rover": { "id": 8, "name": "Perseverance" }
+        },
+        {
+          "id": 2005,
+          "img_src": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/00010/ids/edr/browse/supercam/SCF_0010_0667376527_000ECM_N0030000_01_295J_01.jpg",
+          "earth_date": "2021-02-28",
+          "sol": 10,
+          "camera": {
+            "id": 14,
+            "name": "SUPERCAM",
+            "full_name": "SuperCam Remote Micro-Imager"
+          },
+          "rover": { "id": 8, "name": "Perseverance" }
+        }
+      ]
+    },
+    "opportunity": {
+      "rover": "Opportunity",
+      "photos": [
+        {
+          "id": 3001,
+          "img_src": "https://mars.nasa.gov/mer/gallery/all/opportunity/panoramas/opportunity_panorama_1.jpg",
+          "earth_date": "2004-02-15",
+          "sol": 40,
+          "camera": {
+            "id": 20,
+            "name": "PANCAM",
+            "full_name": "Panoramic Camera"
+          },
+          "rover": { "id": 6, "name": "Opportunity" }
+        },
+        {
+          "id": 3002,
+          "img_src": "https://mars.nasa.gov/mer/gallery/all/opportunity/panoramas/opportunity_panorama_2.jpg",
+          "earth_date": "2004-03-10",
+          "sol": 60,
+          "camera": {
+            "id": 20,
+            "name": "PANCAM",
+            "full_name": "Panoramic Camera"
+          },
+          "rover": { "id": 6, "name": "Opportunity" }
+        },
+        {
+          "id": 3003,
+          "img_src": "https://mars.nasa.gov/mer/gallery/all/opportunity/panoramas/opportunity_panorama_3.jpg",
+          "earth_date": "2005-01-20",
+          "sol": 350,
+          "camera": {
+            "id": 21,
+            "name": "NAVCAM",
+            "full_name": "Navigation Camera"
+          },
+          "rover": { "id": 6, "name": "Opportunity" }
+        },
+        {
+          "id": 3004,
+          "img_src": "https://mars.nasa.gov/mer/gallery/all/opportunity/panoramas/opportunity_panorama_4.jpg",
+          "earth_date": "2007-05-12",
+          "sol": 1150,
+          "camera": {
+            "id": 22,
+            "name": "MI",
+            "full_name": "Microscopic Imager"
+          },
+          "rover": { "id": 6, "name": "Opportunity" }
+        },
+        {
+          "id": 3005,
+          "img_src": "https://mars.nasa.gov/mer/gallery/all/opportunity/panoramas/opportunity_panorama_5.jpg",
+          "earth_date": "2010-08-20",
+          "sol": 2300,
+          "camera": {
+            "id": 20,
+            "name": "PANCAM",
+            "full_name": "Panoramic Camera"
+          },
+          "rover": { "id": 6, "name": "Opportunity" }
+        }
+      ]
+    },
+    "spirit": {
+      "rover": "Spirit",
+      "photos": [
+        {
+          "id": 4001,
+          "img_src": "https://mars.nasa.gov/mer/gallery/all/spirit/panoramas/spirit_panorama_1.jpg",
+          "earth_date": "2004-01-15",
+          "sol": 10,
+          "camera": {
+            "id": 30,
+            "name": "PANCAM",
+            "full_name": "Panoramic Camera"
+          },
+          "rover": { "id": 7, "name": "Spirit" }
+        },
+        {
+          "id": 4002,
+          "img_src": "https://mars.nasa.gov/mer/gallery/all/spirit/panoramas/spirit_panorama_2.jpg",
+          "earth_date": "2004-03-05",
+          "sol": 50,
+          "camera": {
+            "id": 30,
+            "name": "PANCAM",
+            "full_name": "Panoramic Camera"
+          },
+          "rover": { "id": 7, "name": "Spirit" }
+        },
+        {
+          "id": 4003,
+          "img_src": "https://mars.nasa.gov/mer/gallery/all/spirit/panoramas/spirit_panorama_3.jpg",
+          "earth_date": "2005-02-10",
+          "sol": 400,
+          "camera": {
+            "id": 31,
+            "name": "NAVCAM",
+            "full_name": "Navigation Camera"
+          },
+          "rover": { "id": 7, "name": "Spirit" }
+        },
+        {
+          "id": 4004,
+          "img_src": "https://mars.nasa.gov/mer/gallery/all/spirit/panoramas/spirit_panorama_4.jpg",
+          "earth_date": "2007-08-22",
+          "sol": 1200,
+          "camera": {
+            "id": 32,
+            "name": "MI",
+            "full_name": "Microscopic Imager"
+          },
+          "rover": { "id": 7, "name": "Spirit" }
+        },
+        {
+          "id": 4005,
+          "img_src": "https://mars.nasa.gov/mer/gallery/all/spirit/panoramas/spirit_panorama_5.jpg",
+          "earth_date": "2009-03-15",
+          "sol": 1800,
+          "camera": {
+            "id": 30,
+            "name": "PANCAM",
+            "full_name": "Panoramic Camera"
+          },
+          "rover": { "id": 7, "name": "Spirit" }
+        }
+      ]
+    },
+    "sojourner": {
+      "rover": "Sojourner",
+      "photos": [
+        {
+          "id": 5001,
+          "img_src": "https://mars.nasa.gov/MPF/rover/images/sojourner1.jpg",
+          "earth_date": "1997-07-05",
+          "sol": 1,
+          "camera": {
+            "id": 40,
+            "name": "IMP",
+            "full_name": "Imager for Mars Pathfinder"
+          },
+          "rover": { "id": 1, "name": "Sojourner" }
+        },
+        {
+          "id": 5002,
+          "img_src": "https://mars.nasa.gov/MPF/rover/images/sojourner2.jpg",
+          "earth_date": "1997-07-08",
+          "sol": 4,
+          "camera": {
+            "id": 40,
+            "name": "IMP",
+            "full_name": "Imager for Mars Pathfinder"
+          },
+          "rover": { "id": 1, "name": "Sojourner" }
+        },
+        {
+          "id": 5003,
+          "img_src": "https://mars.nasa.gov/MPF/rover/images/sojourner3.jpg",
+          "earth_date": "1997-07-12",
+          "sol": 8,
+          "camera": {
+            "id": 41,
+            "name": "Rover Cam",
+            "full_name": "Rover Camera"
+          },
+          "rover": { "id": 1, "name": "Sojourner" }
+        },
+        {
+          "id": 5004,
+          "img_src": "https://mars.nasa.gov/MPF/rover/images/sojourner4.jpg",
+          "earth_date": "1997-07-18",
+          "sol": 14,
+          "camera": {
+            "id": 40,
+            "name": "IMP",
+            "full_name": "Imager for Mars Pathfinder"
+          },
+          "rover": { "id": 1, "name": "Sojourner" }
+        },
+        {
+          "id": 5005,
+          "img_src": "https://mars.nasa.gov/MPF/rover/images/sojourner5.jpg",
+          "earth_date": "1997-07-25",
+          "sol": 21,
+          "camera": {
+            "id": 40,
+            "name": "IMP",
+            "full_name": "Imager for Mars Pathfinder"
+          },
+          "rover": { "id": 1, "name": "Sojourner" }
+        }
+      ]
+    }
+  }
+}
